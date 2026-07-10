@@ -44,7 +44,7 @@ env:
   # in any drift-detected issue and is the staleness pattern the bugs
   # persona flagged on PR #15 R1.
   HARNESS_VERSION: V0.3.2
-  HARNESS_SHA: ce329581edbeeee54457244e1d8801ce83ef97f0
+  HARNESS_SHA: 644cae64ab50e691b73f19446b25d32874dcdfe2
 
 on:
   schedule:
