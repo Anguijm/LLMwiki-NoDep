@@ -43,8 +43,8 @@ env:
   # pin). An out-of-sync pair will report a misleading version label
   # in any drift-detected issue and is the staleness pattern the bugs
   # persona flagged on PR #15 R1.
-  HARNESS_VERSION: V0.3.0
-  HARNESS_SHA: 519a3f5fd1474c8f24d188b298c60bad1f62ca76
+  HARNESS_VERSION: V0.3.2
+  HARNESS_SHA: ce329581edbeeee54457244e1d8801ce83ef97f0
 
 on:
   schedule:
