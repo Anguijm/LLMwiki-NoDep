@@ -12,7 +12,7 @@ Usage:
 
 Environment:
     GEMINI_API_KEY (required)
-    HARNESS_MODEL  (optional, defaults to gemini-2.5-pro)
+    HARNESS_MODEL  (optional, defaults to gemini-3.5-flash)
 """
 from __future__ import annotations
 
@@ -36,7 +36,7 @@ HALT_FILE = REPO_ROOT / ".harness_halt"
 SESSION_STATE = HARNESS_DIR / "session_state.json"
 
 CALL_CAP = 15
-DEFAULT_MODEL = os.environ.get("HARNESS_MODEL", "gemini-2.5-pro")
+DEFAULT_MODEL = os.environ.get("HARNESS_MODEL", "gemini-3.5-flash")
 EXCLUDED_PERSONAS = {"lead-architect.md", "README.md", "repo_context.md"}
 REPO_CONTEXT = COUNCIL_DIR / "repo_context.md"
 
